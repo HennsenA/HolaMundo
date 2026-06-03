@@ -3,6 +3,7 @@ public class main {
         System.out.println("Hola mundo");
         ordenamientos ord = new ordenamientos();
         ord.bubbleSort();
+        System.out.println("Adios mundo");
     }
 }
 
