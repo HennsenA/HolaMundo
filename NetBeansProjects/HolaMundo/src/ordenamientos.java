@@ -25,5 +25,6 @@ public class ordenamientos {
         for(int i=0; i<numeros.length;i=i+1){
             System.out.print(numeros[i]+"|");
         }
+        System.out.println("");
     }
 }
